@@ -1,4 +1,4 @@
-import streamlit as st
+app.py
 
 with st.sidebar:
     st.image("https://via.placeholder.com/150x150.png?text= ")
